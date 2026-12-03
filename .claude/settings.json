@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cd \"$CLAUDE_PROJECT_DIR\" && uv run --quiet python -m estadista.verificar --hook",
+            "timeout": 60,
+            "statusMessage": "Verificando procedencia de los gráficos..."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+# Obra de terceros: no se publica
+Gráficos @jongonzlz | Notion/
+docs/catalogo_jon.md
+docs/calibracion.md
+calibracion/
+# Lo que genera cada usuario (no se borra en local: solo no se sube)
+datos/
+graficos/*
+!graficos/scripts/
+graficos/scripts/*
+!graficos/scripts/.gitkeep
+docs/galeria.md
+# Para mostrar un gráfico en el README: !graficos/png/<nombre>.png (y quitar graficos/* de arriba para png/)
+# Servidores MCP de terceros: se instalan con ./instalar_mcps.sh
+mcps/
+# Local
+.venv/
+.claude/settings.local.json
+.DS_Store
+__pycache__/
+*.pyc
+*.descarga

@@ -1,0 +1,76 @@
+{
+  "mcpServers": {
+    "ine": {
+      "type": "stdio",
+      "command": "uv",
+      "args": [
+        "run",
+        "--directory",
+        "mcps/ine-mcp",
+        "ine-mcp"
+      ],
+      "env": {}
+    },
+    "eurostat": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@cyanheads/eurostat-mcp-server@0.11.4"
+      ],
+      "env": {}
+    },
+    "oecd": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "oecd-mcp@4.0.0"
+      ],
+      "env": {}
+    },
+    "datos-gob-es": {
+      "type": "stdio",
+      "command": "mcps/datos-gob-es-mcp/.venv/bin/python",
+      "args": [
+        "mcps/datos-gob-es-mcp/server.py"
+      ],
+      "env": {
+        "AEMET_API_KEY": "${AEMET_API_KEY:-}"
+      }
+    },
+    "imf": {
+      "type": "stdio",
+      "command": "uv",
+      "args": [
+        "run",
+        "--directory",
+        "mcps/imf-data-mcp",
+        "imf-data-mcp"
+      ],
+      "env": {}
+    },
+    "world-bank": {
+      "type": "stdio",
+      "command": "uv",
+      "args": [
+        "run",
+        "--directory",
+        "mcps/world_bank_mcp_server",
+        "world_bank_mcp_server"
+      ],
+      "env": {}
+    },
+    "fred": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "fred-mcp-server@1.2.0"
+      ],
+      "env": {
+        "FRED_API_KEY": "${FRED_API_KEY:-}"
+      }
+    }
+  }
+}
