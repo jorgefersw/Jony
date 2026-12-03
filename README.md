@@ -62,3 +62,8 @@ Python 3.12 si hace falta) y Node.js (para los MCP de Eurostat, OCDE y FRED). FR
   [datos.gob.es](https://github.com/AlbertoUAH/datos-gob-es-mcp), [FMI](https://github.com/c-cf/imf-data-mcp),
   [Banco Mundial](https://github.com/anshumax/world_bank_mcp_server) y, vía npx, Eurostat, OCDE y FRED.
 - Datos: INE, Eurostat, OCDE, Seguridad Social, IGAE, Banco de España y demás organismos citados en cada gráfico.
+
+## Licencia
+
+Código bajo licencia [MIT](LICENSE). Los datos que descarga son de sus organismos y se rigen por sus
+condiciones de reutilización; los servidores MCP de terceros tienen sus propias licencias.

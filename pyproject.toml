@@ -3,6 +3,7 @@ name = "jony"
 version = "0.1.0"
 description = "Jony: gráficos económicos y demográficos de España con datos oficiales, para Claude Code"
 readme = "README.md"
+license = "MIT"
 requires-python = ">=3.10"
 dependencies = [
     "pandas>=2.3",
